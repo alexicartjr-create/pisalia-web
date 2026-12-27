@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Es una estafa? Comprueba un anuncio de alquiler | Pisalia</title>
+<meta name="description" content="Pega un anuncio de habitación o los mensajes que te han enviado y mira si llevan frases típicas de estafa. Gratis, sin cuenta y sin enviar nada.">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
+<link rel="canonical" href="https://pisalia.app/estafa.html">
+<link rel="alternate" hreflang="es" href="https://pisalia.app/estafa.html">
+<link rel="alternate" hreflang="ca" href="https://pisalia.app/estafa-cat.html">
+<link rel="alternate" hreflang="en" href="https://pisalia.app/scam-check.html">
+<link rel="alternate" hreflang="x-default" href="https://pisalia.app/estafa.html">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+<div class="envoltura">
+<a class="marca" href="index.html" aria-label="Pisalia, inicio"><svg aria-hidden="true" focusable="false" viewBox="20 20 68 68"><rect x="20" y="20" width="68" height="68" rx="14.96" fill="#D61C4B"/><path d="M29 48.6L54 29.6L79 48.6" fill="none" stroke="#FFFFFF" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="31.7" y="59" width="6.6" height="20" rx="3.3" fill="#FFFFFF"/><rect x="41.2" y="54" width="6.6" height="25" rx="3.3" fill="#FFFFFF"/><rect x="50.7" y="45.5" width="6.6" height="33.5" rx="3.3" fill="#FFFFFF"/><rect x="60.2" y="50.5" width="6.6" height="28.5" rx="3.3" fill="#FFA3B7"/><rect x="69.7" y="61" width="6.6" height="18" rx="3.3" fill="#FFFFFF"/></svg><span class="wm">pisalia<i>.</i></span></a>
+<nav class="idiomas" aria-label="Idioma">
+<ul><li><a href="estafa.html" hreflang="es" lang="es" aria-current="page">Castellano</a></li><li><a href="estafa-cat.html" hreflang="ca" lang="ca">Català</a></li><li><a href="scam-check.html" hreflang="en" lang="en">English</a></li></ul>
+</nav>
+</div>
+</header>
+<main id="contenido" tabindex="-1">
+<div class="envoltura">
+<h1>¿Es una estafa?</h1>
+<p class="entradilla">Pega un anuncio o unos mensajes y te marcamos las frases típicas de estafa.</p>
+<noscript><p class="aviso">Necesitas activar JavaScript para comprobar un texto. Lo hace tu navegador, sin enviarlo a ningún sitio.</p></noscript>
+<div id="mira" hidden>
+<label class="campo" for="texto">Pega aquí un anuncio o unos mensajes, de donde sean</label>
+<textarea id="texto" rows="8" maxlength="6000" autocomplete="off" aria-describedby="privado error"></textarea>
+<p class="error" id="error" role="alert"></p>
+<p class="nota" id="privado">Lo que pegas no sale de tu móvil y no se guarda. Hasta 6.000 caracteres.</p>
+<button class="boton" type="button" id="comprobar">Comprobar</button>
+<div id="titular" role="status"></div>
+<div id="resultado"></div>
+</div>
+<details class="pedir">
+<summary>Tres cosas que pedir</summary>
+<ol class="pasos"><li>Una videollamada en directo desde el piso, si no puedes ir a verlo.</li><li>Quién firma el contrato y con qué derecho: si es suyo, la nota simple; si está de alquiler, su contrato y el permiso para alquilar la habitación.</li><li>El contrato, para leerlo entero antes de pagar.</li></ol>
+</details>
+<h2 id="pagado">Si ya has pagado</h2>
+<ol class="pasos"><li>Llama ya a tu banco y pide que intenten frenar o recuperar el pago.</li><li>No pagues nada más y guarda el anuncio, los mensajes y los justificantes.</li><li>Denuncia en comisaría: Policía Nacional (<a href="tel:091">091</a>) o Guardia Civil (<a href="tel:062">062</a>).</li><li>En el <a href="tel:017">017</a>, la línea de INCIBE, te orientan gratis.</li></ol>
+<p class="nota">Pisalia es una app para encontrar habitación y con quién vivir. Su chat te avisa de estas mismas señales. <a href="index.html">Conocer Pisalia</a></p>
+</div>
+</main>
+<footer class="pie">
+<div class="envoltura">
+<nav aria-label="Páginas de Pisalia">
+<ul><li><a href="index.html">Inicio</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="borrar-cuenta.html">Borrar la cuenta</a></li><li><a href="soporte.html">Soporte</a></li><li><a href="estafa.html" aria-current="page">¿Es una estafa?</a></li><li><a href="condiciones.html">Condiciones y normas</a></li><li><a href="aviso-legal.html">Datos del titular</a></li><li><a href="proteccion-menores.html">Protección de menores</a></li></ul>
+</nav>
+<p>Pisalia, la app de compañeros de piso, está en beta. Solo para mayores de 18 años.</p>
+</div>
+</footer>
+<script src="estafa.js"></script>
+</body>
+</html>

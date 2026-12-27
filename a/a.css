@@ -1,0 +1,77 @@
+/* Pisalia · la página de un anuncio compartido (pisalia.app/a/#código). Los colores y la letra de la app (www/css/base.css). Nada de otras webs. */
+@font-face{font-family:"Pisalia Sans";src:url(../fonts/pisalia-sans-latin.woff2) format("woff2");font-weight:400 760;font-stretch:100% 116%;font-display:swap}
+:root{color-scheme:light dark;--bg:#FAF6F8;--card:#FFFFFF;--fill:#F1ECEF;--label:#2A0D1C;--sec:#6F5C66;--sep:#E6DAE1;--tint:#BE1742;--btn:#D61C4B;--warn:#FFEFD2;--on-warn:#5A3400;--vino:#2A0D1C;--vino2:#42192E}
+@media (prefers-color-scheme:dark){:root{--bg:#170A11;--card:#26131D;--fill:#35202B;--label:#FAEFF3;--sec:#C2AEB8;--sep:#3A2430;--tint:#FF90A8;--warn:#3E2B0B;--on-warn:#FFE3B3;--vino:#34131F;--vino2:#4C2234}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--vino)}
+body{margin:0;background:var(--bg);color:var(--label);font:17px/1.5 "Pisalia Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:var(--tint);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--label);outline-offset:3px;border-radius:8px}
+header :focus-visible,.foto :focus-visible{outline-color:#FFFFFF}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;padding:calc(8px + env(safe-area-inset-top)) 16px 8px;background:var(--vino);color:#FFFFFF}
+.marca{display:inline-flex;align-items:center;gap:10px;min-height:48px;color:inherit;text-decoration:none;font-weight:760;font-stretch:116%;font-size:21px;letter-spacing:-.045em}
+.marca svg{width:32px;height:32px}
+.idiomas{display:flex;padding:0;border-radius:99px;background:var(--vino2)}
+.idiomas button{min-width:48px;min-height:48px;border-radius:99px;font-size:15px;font-weight:600;color:#E9D7DF}
+.idiomas button[aria-pressed="true"]{background:#FFFFFF;color:#2A0D1C}
+
+/* La foto, a todo lo ancho; la hoja clara sube sobre ella */
+main{max-width:720px;margin:0 auto}
+.foto{position:relative;aspect-ratio:4/3;max-height:62vh;width:100%;background:var(--vino2);color:#FFFFFF;overflow:hidden}
+.foto img{display:block;width:100%;height:100%;object-fit:cover}
+.foto .n{position:absolute;right:14px;bottom:44px;padding:5px 12px;border-radius:99px;background:rgb(42 13 28/.82);font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.foto.sin{aspect-ratio:auto;padding:24px 20px 52px;font-size:16px}
+.foto.sin p{margin:0;max-width:34em}
+.hoja{position:relative;margin-top:-32px;padding:26px 20px 28px;border-radius:32px 32px 0 0;background:var(--bg)}
+.tira{display:flex;gap:8px;margin:0 -20px 22px;padding:3px 20px;overflow-x:auto;scrollbar-width:none}
+.tira::-webkit-scrollbar{display:none}
+.tira button{flex:none;width:76px;height:60px;border-radius:14px;overflow:hidden;background:var(--fill)}
+.tira img{display:block;width:100%;height:100%;object-fit:cover}
+.tira button[aria-current="true"]{outline:3px solid var(--tint);outline-offset:0;border-radius:14px}
+
+h1,h2{margin:0;font-weight:680;font-stretch:114%;line-height:1.14;letter-spacing:-.028em;text-wrap:balance}
+h1{font-size:clamp(26px,7.4vw,34px)}
+h2{font-size:21px;margin:32px 0 10px}
+p{margin:0 0 10px;text-wrap:pretty}
+.sitio{margin:8px 0 0;color:var(--sec)}
+.precio{margin:18px 0 0;font-size:16px;color:var(--sec)}
+.precio b{font-size:34px;line-height:1.1;font-weight:720;font-stretch:112%;letter-spacing:-.03em;color:var(--label)}
+.ojo{margin:20px 0 0;padding:14px 18px;border-radius:20px;background:var(--warn);color:var(--on-warn)}
+.ojo b{display:block}
+dl{margin:0;border-top:1px solid var(--sep)}
+dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:11px 0;border-bottom:1px solid var(--sep)}
+dt{color:var(--sec)}
+dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+dl .tot dt,dl .tot dd{color:var(--label);font-weight:720}
+ul{margin:0;padding:0;list-style:none;columns:2 9.5em;column-gap:20px}
+li{padding:5px 0 5px 20px;break-inside:avoid;position:relative}
+li::before{content:"";position:absolute;left:2px;top:.86em;width:8px;height:8px;border-radius:3px;background:var(--tint)}
+.desc{white-space:pre-line}
+.nota{font-size:15px;color:var(--sec)}
+.nota+.nota{margin-top:10px}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--sep)}
+footer a{display:inline-flex;align-items:center;min-height:48px;margin-right:20px}
+
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;width:100%;padding:12px 22px;border-radius:99px;background:var(--btn);color:#FFFFFF;font-weight:680;font-size:17px;text-align:center;text-decoration:none;transition:transform .14s cubic-bezier(.23,1,.32,1)}
+.btn:active{transform:scale(.98)}
+.btn.off{background:var(--fill);color:var(--label)}
+.caja{margin-top:32px}
+.caja .nota{margin:12px 4px 0}
+/* Abajo, siempre a mano: cuánto es y verla en Pisalia. Solo cuando el botón lleva a algún sitio */
+#pie{position:sticky;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--sep)}
+#pie .in{display:flex;align-items:center;gap:16px;max-width:688px;margin:0 auto}
+#pie p{margin:0;flex:none;font-size:14px;line-height:1.25;color:var(--sec)}
+#pie p b{display:block;font-size:20px;color:var(--label)}
+#pie .btn{width:auto;flex:1;min-height:50px}
+.solo .hoja{margin-top:0;padding-top:44px;min-height:60vh;border-radius:0}
+.solo .btn{margin-top:24px}
+
+.esq{height:16px;width:62%;border-radius:8px;background:var(--fill)}
+.esq.g{height:32px;width:88%;margin-bottom:16px}
+.esq.c{width:40%}
+@media (min-width:720px){.foto{border-radius:0 0 32px 32px}.hoja{padding-inline:32px}.tira{margin-inline:-32px;padding-inline:32px}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
